@@ -2,7 +2,7 @@
 
 # STL-Copilot für Windows
 
-**Deine 3D-Druck-Sammlung auf dem Laptop oder PC.** STL-Copilot zeigt deine Ordner als Projekte: mit drehbaren 3D-Vorschauen, Beschreibungen, Suche und direktem Öffnen in Bambu Studio, OrcaSlicer oder Anycubic Slicer Next. Ein normales Programm für Windows 10 und 11 (64 Bit), ohne Docker, ohne Server und ohne Anmeldung.
+**Deine 3D-Druck-Sammlung auf dem Laptop oder PC.** STL-Copilot zeigt deine Ordner als Projekte: mit drehbaren 3D-Vorschauen, Beschreibungen, Suche und direktem Öffnen in Bambu Studio, OrcaSlicer, Anycubic Slicer Next oder Creality Print. Ein normales Programm für Windows 10 und 11 (64 Bit), ohne Docker, ohne Server und ohne Anmeldung.
 
 **[Setup herunterladen](https://github.com/ossilampe/Windows/releases)** · Entwickelt von [ossilampe](https://github.com/ossilampe)
 
