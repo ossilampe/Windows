@@ -23,6 +23,7 @@
 ## Gut zu wissen
 
 - Wenn du das Fenster schließt, läuft STL-Copilot neben der Uhr weiter. Ein Klick auf das Symbol öffnet es wieder, mit der rechten Maustaste beendest du es.
+- Mit **Öffnen mit …** öffnest du Dateien in jedem anderen Programm, zum Beispiel FreeCAD. Einschalten unter **Einstellungen → Slicer → Andere Programme**, danach per Rechtsklick auf das große Modell. Das Programm bekommt eine Kopie.
 - STL-Copilot ist nur auf diesem PC erreichbar, nicht für andere Geräte im Netz. Fremde Webseiten kommen nicht heran.
 - Das Fenster zeigt Microsoft Edge oder Chrome mit einem eigenen Profil, getrennt von deinem normalen Browser.
 - Windows-PC und NAS haben getrennte Favoriten und Einstellungen, auch wenn sie dieselben Ordner zeigen.
