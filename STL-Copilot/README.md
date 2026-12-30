@@ -39,4 +39,8 @@
 
 Hier liegen nur die Teile für Windows: Startprogramm, Symbol neben der Uhr und Setup. Der gemeinsame Kern kommt aus [Docker/STL-Copilot](https://github.com/ossilampe/Docker/tree/main/STL-Copilot). Zum Bauen den Ordner `programm` dort als `windows` hineinkopieren und mit Python 3.12 und [Inno Setup 6](https://jrsoftware.org/isinfo.php) `python windows/bauen.py` starten. Das Ergebnis liegt in `windows/ausgabe`.
 
+## Lizenz
+
+STL-Copilot steht unter der [GNU AGPL-3.0](LICENSE). Du darfst den Code nutzen, anpassen und weitergeben. Wenn du eine geänderte Version weitergibst oder anderen über das Netz anbietest, muss ihr Quellcode ebenfalls unter der AGPL-3.0 offen sein.
+
 Die Lizenztexte aller mitgelieferten Bausteine legt das Setup im Programmordner unter `lizenzen` ab.
