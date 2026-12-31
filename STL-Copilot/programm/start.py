@@ -1,4 +1,4 @@
-"""STL-Copilot als Windows-Programm: Server auf 127.0.0.1, eigenes Fenster und Symbol neben der Uhr.
+"""STL-Lotse als Windows-Programm: Server auf 127.0.0.1, eigenes Fenster und Symbol neben der Uhr.
 
     pythonw windows/start.py             startet oder holt das laufende Fenster nach vorn
     pythonw windows/start.py --beenden   beendet das laufende Exemplar (benutzt das Setup)
@@ -21,19 +21,20 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from windows import symbol  # noqa: E402
 
-NAME = "STL-Copilot"
+NAME = "STL-Lotse"
+FOLDER = "STL-Copilot"  # Datenordner heißt weiter wie vor 1.12.0, sonst fehlen nach dem Update alle Einstellungen und Favoriten
 PORT = 47815  # fester Wunschport, damit sich das Fenster Slicer-Freigaben merkt; ist er belegt, gilt ein freier
 OTHER = os.environ.get("STL_COPILOT_DATEN")
-DATA = Path(OTHER or Path(os.environ["LOCALAPPDATA"], NAME))
+DATA = Path(OTHER or Path(os.environ["LOCALAPPDATA"], FOLDER))
 TAG = "-" + hashlib.sha256(str(DATA).lower().encode()).hexdigest()[:8] if OTHER else ""
 TITLE, MUTEX = NAME + TAG, "Local\\STL-Copilot-laeuft" + TAG
 TEXTS = {
     "open": ("Öffnen", "Open"), "quit": ("Beenden", "Quit"),
-    "runs": ("STL-Copilot läuft hier weiter. Klicke auf das Symbol, um das Fenster wieder zu öffnen. Mit der rechten "
+    "runs": ("STL-Lotse läuft hier weiter. Klicke auf das Symbol, um das Fenster wieder zu öffnen. Mit der rechten "
              "Maustaste beendest du es.",
-             "STL-Copilot keeps running here. Click the icon to open the window again, right-click to quit."),
-    "failed": ("STL-Copilot konnte nicht starten. Einzelheiten stehen in dieser Datei:\n\n",
-               "STL-Copilot could not start. Details are in this file:\n\n"),
+             "STL-Lotse keeps running here. Click the icon to open the window again, right-click to quit."),
+    "failed": ("STL-Lotse konnte nicht starten. Einzelheiten stehen in dieser Datei:\n\n",
+               "STL-Lotse could not start. Details are in this file:\n\n"),
 }
 log = logging.getLogger("stl-copilot.windows")
 

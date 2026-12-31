@@ -44,7 +44,7 @@ def licences(site):
     """Lizenztexte aller mitgelieferten Bausteine einsammeln; fehlt einer, bricht der Bau ab."""
     out = PROG / "lizenzen"
     out.mkdir()
-    shutil.copy(ROOT / "LICENSE", out / "STL-Copilot.txt")
+    shutil.copy(ROOT / "LICENSE", out / "STL-Lotse.txt")
     shutil.copy(PROG / "python" / "LICENSE.txt", out / "Python.txt")
     shutil.copy(ROOT / "app/static/vendor/three-LICENSE.txt", out / "three.js.txt")
     missing, table = [], [f"Python {PYTHON}", "three.js"]
@@ -67,9 +67,9 @@ def licences(site):
     if missing:
         sys.exit("Ohne Lizenztext: " + ", ".join(missing))
     (out / "Übersicht.txt").write_text(
-        "STL-Copilot steht unter der GNU AGPL-3.0 (STL-Copilot.txt). Quellcode: https://github.com/ossilampe/Docker und\n"
+        "STL-Lotse steht unter der GNU AGPL-3.0 (STL-Lotse.txt). Quellcode: https://github.com/ossilampe/Docker und\n"
         "https://github.com/ossilampe/Windows\n\n"
-        "STL-Copilot für Windows enthält außerdem diese Bausteine. Ihre Lizenztexte liegen in diesem Ordner.\n\n"
+        "STL-Lotse für Windows enthält außerdem diese Bausteine. Ihre Lizenztexte liegen in diesem Ordner.\n\n"
         + "\n".join(table) + "\n", "utf-8")
 
 

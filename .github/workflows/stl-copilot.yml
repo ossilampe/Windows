@@ -1,4 +1,4 @@
-name: STL-Copilot Setup
+name: STL-Lotse Setup
 
 # Baut aus der neuesten veröffentlichten Version von Docker/STL-Copilot das Windows-Setup, wenn es hier noch fehlt
 on:
@@ -77,4 +77,4 @@ jobs:
             echo
             echo "Für NAS und Heimserver gibt es die [Docker-Version](https://github.com/ossilampe/Docker/tree/main/STL-Copilot)."
           } > notes.md
-          gh release create "stl-copilot-v$v" "kern/STL-Copilot/windows/ausgabe/STL-Copilot-Setup-$v.exe" --title "STL-Copilot $v für Windows" --notes-file notes.md --target "$GITHUB_SHA" --latest
+          gh release create "stl-copilot-v$v" "kern/STL-Copilot/windows/ausgabe/STL-Copilot-Setup-$v.exe" --title "STL-Lotse $v für Windows" --notes-file notes.md --target "$GITHUB_SHA" --latest
