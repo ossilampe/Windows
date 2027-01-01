@@ -2,7 +2,7 @@
 
 # STL-Lotse für Windows
 
-> **Neuer Name:** STL-Lotse hieß bis Version 1.11.0 STL-Copilot. Installiere einfach das neue Setup, Einstellungen und Favoriten bleiben erhalten. Setup-Datei und Datenordner heißen weiter STL-Copilot.
+> **Neuer Name:** STL-Lotse hieß bis Version 1.11.0 STL-Copilot. Installiere einfach das neue Setup, Einstellungen und Favoriten bleiben erhalten. Beim ersten Öffnen erklärt ein kurzer Hinweis den neuen Namen. Setup-Datei und Datenordner heißen weiter STL-Copilot.
 
 **Deine 3D-Druck-Sammlung auf dem Laptop oder PC.** STL-Lotse zeigt deine Ordner als Projekte: mit drehbaren 3D-Vorschauen, Beschreibungen, Suche und direktem Öffnen in Bambu Studio, OrcaSlicer, Anycubic Slicer Next oder Creality Print. Ein normales Programm für Windows 10 und 11 (64 Bit), ohne Docker, ohne Server und ohne Anmeldung.
 
